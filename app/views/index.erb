@@ -1,0 +1,10 @@
+<h1>Our recipes</h1>
+<ul>
+<% @recipes.each do |recipe| %>
+<li>Name: <%= recipe.name%></li>
+<li>Ingredients: <%= recipe.ingredients%></li>
+<li>Cook_time: <%= recipe.cook_time%></li>
+
+<% end %>
+
+</ul>
